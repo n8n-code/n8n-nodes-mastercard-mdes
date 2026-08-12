@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-mastercard-mdes",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "API enables issuer partners to resolve consumer payment account queries.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-mastercard-mdes",
